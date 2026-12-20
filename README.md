@@ -2,38 +2,87 @@
 
 
 
+
+---
+
+## 🎯 CURRENT FOCUS
+
+<div align="center">
+
+<table>
+<tr>
+<td align="center" width="50%">
+
+🔬
+
+**DATA SCIENCE**
+
+<sub>Exploring data and discovering insights.</sub>
+
+</td>
+<td align="center" width="50%">
+
+💻
+
+**PROGRAMMING**
+
+<sub>Learning Python, Java and SQL.</sub>
+
+</td>
+</tr>
+<tr>
+<td align="center" width="50%">
+
+🧠
+
+**CONTINUOUS LEARNING**
+
+<sub>Expanding knowledge every day.</sub>
+
+</td>
+<td align="center" width="50%">
+
+🚀
+
+**INNOVATION**
+
+<sub>Turning ideas into meaningful solutions.</sub>
+
+</td>
+</tr>
+</table>
+
+</div>
+
 ---
 
 <div align="center">
 
-### ◈ BEYOND THE CODE
+<br/>
 
-<p>
-  <img src="https://img.shields.io/badge/STATUS-LEARNING-FF304F?style=for-the-badge&labelColor=09090F" />
-  <img src="https://img.shields.io/badge/MINDSET-GROWTH-9B59B6?style=for-the-badge&labelColor=09090F" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF304F,50:8B2FC9,100:09090F&height=2&section=footer" width="85%" />
 
 <br/>
 
-### 「 THINK · CREATE · EVOLVE 」
+### ◈ THINK. CREATE. EVOLVE. ◈
 
-*Driven by curiosity. Defined by continuous learning.*
+<sub>Driven by curiosity. Inspired by technology.</sub>
 
-<br/>
+<br/><br/>
 
 <a href="https://github.com/Yutharshan">
-  <img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
+<img src="https://img.shields.io/badge/CONNECT%20ON%20GITHUB-09090F?style=for-the-badge&logo=github&logoColor=white&labelColor=09090F" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:FF304F,50:8B2FC9,100:09090F&height=3&section=footer" width="80%" />
+<sub>© 2026 Yutharshan · Crafted with passion & code.</sub>
 
-<sub>© 2026 Yutharshan · Crafted with curiosity & code.</sub>
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,45:30105C,100:FF304F&height=110&section=footer" width="100%" />
 
 </div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:09090F,50:30105C,100:FF304F&height=100&section=footer" width="100%" />
 
 
 
