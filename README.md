@@ -4,95 +4,103 @@
 
 
 
-<!-- ═══════════════ HEADER ═══════════════ -->
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080B1A,45:172554,100:4C1D95&height=190&section=header&text=YUTHARSHAN&fontSize=52&fontColor=FFFFFF&fontAlignY=45&desc=DATA%20SCIENCE%20UNDERGRADUATE&descSize=16&descAlignY=70&descColor=CBD5E1" />
+<img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:3B101C,50:542332,100:3B101C&text=YUTHARSHAN&fontColor=F5EBDD&fontSize=55&fontAlignY=38&desc=DATA%20SCIENCE%20%7C%20TECHNOLOGY%20%7C%20DEVELOPMENT&descAlignY=60&descColor=DCC8B2&animation=fadeIn" width="100%"/>
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=18&duration=3000&pause=1000&color=60A5FA&center=true&vCenter=true&width=550&lines=Data+Science+Undergraduate;Python+%7C+Java+%7C+SQL;Exploring+Data+%26+Technology" />
+### ✦ Building Knowledge. Creating Impact. ✦
 
-</div>
-
----
-
-<!-- ═══════════════ ABOUT ═══════════════ -->
-
-<h2 align="center">🔷 ABOUT ME</h2>
-
-<div align="center">
-
-🎓 **Data Science Undergraduate**  
-🏛️ SLTC Research University  
-🌍 Sri Lanka  
+**Data Science Undergraduate | Aspiring Data Professional**
 
 <br/>
-
-Interested in transforming data into meaningful insights  
-and exploring the world of technology and programming.
-
-</div>
-
----
-
-<!-- ═══════════════ TECH STACK ═══════════════ -->
-
-<h2 align="center">💻 TECHNOLOGIES & TOOLS</h2>
-
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,java,mysql,git,github,vscode&theme=dark" />
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white"/>
-<img src="https://img.shields.io/badge/SQL-4169E1?style=for-the-badge&logo=mysql&logoColor=white"/>
-<img src="https://img.shields.io/badge/Data%20Analytics-7C3AED?style=for-the-badge&logo=databricks&logoColor=white"/>
-
-</div>
-
----
-
-<!-- ═══════════════ INTERESTS ═══════════════ -->
-
-<h2 align="center">🧠 AREAS OF INTEREST</h2>
-
-<div align="center">
-
-🔹 Data Science  
-🔹 Data Analytics  
-🔹 Programming & Software Development  
-🔹 Machine Learning  
-🔹 Technology & Innovation  
-
-</div>
-
----
-
-<!-- ═══════════════ CONNECT ═══════════════ -->
-
-<h2 align="center">🌐 CONNECT WITH ME</h2>
-
-<div align="center">
-
-<a href="https://www.linkedin.com/in/yutharshan-kanapathippillai-1a6276414/">
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
 
 <a href="https://github.com/Yutharshan">
-<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-3B101C?style=for-the-badge&logo=github&logoColor=F5EBDD"/>
+</a>
+<a href="https://www.linkedin.com/in/yutharshan-kanapathippillai-1a6276414/">
+<img src="https://img.shields.io/badge/LinkedIn-3B101C?style=for-the-badge&logo=linkedin&logoColor=F5EBDD"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-3B101C?style=for-the-badge&logo=gmail&logoColor=F5EBDD"/>
 </a>
 
 </div>
 
-<br/>
+---
 
-<!-- ═══════════════ FOOTER ═══════════════ -->
+##  About Me
+
+```yaml
+Name: Yutharshan
+Field: Data Science
+University: SLTC Research University
+Interests:
+  - Data Science
+  - Programming
+  - Data Analytics
+  - Technology
+  - Problem Solving
+Currently_Learning:
+  - Python
+  - Java
+  - Data Analytics
+  - SQL
+```
+
+I am a Data Science undergraduate passionate about technology, programming, and transforming data into meaningful insights.
+
+I enjoy learning new technologies, improving my technical skills, and developing practical solutions through logical thinking and creativity.
+
+---
+
+##  Tech Stack & Tools
 
 <div align="center">
+
+### Programming Languages
+
+<img src="https://skillicons.dev/icons?i=python,java,html,css,js&theme=light"/>
+
+### Data & Development Tools
+
+<img src="https://skillicons.dev/icons?i=mysql,git,github,vscode,idea&theme=light"/>
+
+### Creative Tools
+
+<img src="https://img.shields.io/badge/Adobe_Photoshop-3B101C?style=for-the-badge&logo=adobephotoshop&logoColor=F5EBDD"/>
+<img src="https://img.shields.io/badge/Adobe_Lightroom-3B101C?style=for-the-badge&logo=adobelightroom&logoColor=F5EBDD"/>
+
+</div>
+
+---
+
+##  GitHub Statistics
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Yutharshan&show_icons=true&hide_border=true&bg_color=3B101C&title_color=E8CFAF&text_color=F5EBDD&icon_color=C9A66B"/>
+
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=Yutharshan&hide_border=true&background=3B101C&ring=C9A66B&fire=E8CFAF&currStreakLabel=F5EBDD&sideLabels=F5EBDD&dates=DCC8B2"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Yutharshan&layout=compact&hide_border=true&bg_color=3B101C&title_color=E8CFAF&text_color=F5EBDD"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### ✦ A LITTLE MORE EVERY DAY ✦
+
+*Learning continuously. Building thoughtfully. Growing professionally.*
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&color=0:3B101C,50:542332,100:3B101C&section=footer" width="100%"/>
+
+</div>
+
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4C1D95,50:172554,100:080B1A&height=110&section=footer"/>
 
