@@ -31,30 +31,36 @@
 
 ---
 
-##  About Me
-
-```yaml
-Name: Yutharshan
-Field: Data Science
-University: SLTC Research University
-Interests:
-  - Data Science
-  - Programming
-  - Data Analytics
-  - Technology
-  - Problem Solving
-Currently_Learning:
-  - Python
-  - Java
-  - Data Analytics
-  - SQL
-```
-
-I am a Data Science undergraduate passionate about technology, programming, and transforming data into meaningful insights.
-
-I enjoy learning new technologies, improving my technical skills, and developing practical solutions through logical thinking and creativity.
 
 ---
+
+<div align="center">
+
+## ✦ ABOUT ME ✦
+
+### Data Science Undergraduate | Aspiring Data Professional
+
+<p align="center">
+  <img src="https://img.shields.io/badge/DRIVEN_BY-CURIOSITY-3B101C?style=flat-square&labelColor=3B101C&color=C9A66B"/>
+  <img src="https://img.shields.io/badge/FOCUSED_ON-INNOVATION-3B101C?style=flat-square&labelColor=3B101C&color=F5EBDD"/>
+</p>
+
+</div>
+
+I am a **Data Science undergraduate at SLTC Research University**, passionate about programming, data analytics, and emerging technologies.
+
+I enjoy exploring technical concepts, developing problem-solving skills, and turning ideas into meaningful solutions through continuous learning and practical experience.
+
+**My focus:** Data • Technology • Analytical Thinking • Continuous Growth
+
+<div align="center">
+
+*Driven by curiosity. Guided by innovation. Focused on growth.*
+
+</div>
+
+---
+
 
 ##  Tech Stack & Tools
 
